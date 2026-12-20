@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grow Pack Movers Sdn Bhd | Reliable House, Office &amp; International Movers in Penang</title>
+  <meta name="description" content="Established since 2012, Grow Pack Movers Sdn Bhd is Penang's trusted house, condo, office, machinery & international moving specialist. Get a free WhatsApp quote today." />
+
+  <link rel="icon" type="image/png" href="images/logo.png" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#070D1F',
+              900: '#0B132B',
+              800: '#111827',
+              700: '#1E293B',
+            },
+            crimson: {
+              600: '#C81E1E',
+              700: '#A61818',
+              50: '#FEF2F2',
+            },
+            gold: {
+              400: '#FACC15',
+              500: '#F59E0B',
+            },
+            wa: {
+              600: '#16A34A',
+              700: '#15803D',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: #1E293B;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    }
+    /* Subtle view transition */
+    .page-view {
+      display: none;
+      animation: fadeSlideIn 0.28s ease-out forwards;
+    }
+    .page-view.active {
+      display: block;
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* WhatsApp subtle pulse */
+    @keyframes waPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.55); }
+      50% { box-shadow: 0 0 0 14px rgba(22, 163, 74, 0); }
+    }
+    .wa-pulse {
+      animation: waPulse 2.4s infinite;
+    }
+    /* Hero background with fallback gradient */
+    .hero-bg {
+      background-color: #0B132B;
+      background-image:
+        linear-gradient(115deg, rgba(11, 19, 43, 0.93) 0%, rgba(17, 24, 39, 0.82) 55%, rgba(127, 29, 29, 0.6) 100%),
+        url('images/truck-side.jpg');
+      background-size: cover;
+      background-position: center 60%;
+    }
+    .sub-hero-bg {
+      background-color: #0B132B;
+      background-image: linear-gradient(135deg, #0B132B 0%, #111827 60%, #7F1D1D 100%);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-crimson-600 selection:text-white">
+
+  <!-- ==================== TOP UTILITY BAR ==================== -->
+  <div class="bg-navy-900 text-slate-300 text-xs sm:text-[13px] border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
+        <span class="inline-flex items-center gap-1.5">
+          <i class="fa-regular fa-clock text-gold-400"></i>
+          <span>Mon–Fri: 8:30 AM – 5:30 PM | Sat: 8:30 AM – 12:30 PM</span>
+        </span>
+        <span class="hidden md:inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-location-dot text-crimson-600"></i>
+          <span>Ayer Itam, Penang</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-4 font-medium">
+        <a href="tel:+6048260407" class="hover:text-white transition inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-phone text-gold-400 text-xs"></i>
+          <span>+604-826 0407</span>
+        </a>
+        <span class="text-slate-600">|</span>
+        <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20to%20enquire%20about%20a%20moving%20quote." target="_blank" rel="noopener" class="text-emerald-400 hover:text-emerald-300 transition inline-flex items-center gap-1.5">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+          <span>+6012-418 3910</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY GLASSMORPHIC NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo (Custom SVG G.P.M Globe Emblem) -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-12 h-12 flex-shrink-0 transition-transform duration-200 group-hover:scale-105">
+            <img src="images/logo.png" alt="Grow Pack Movers Logo" class="w-full h-full object-contain" />
+          </div>
+          <div class="leading-tight">
+            <span class="block font-display font-extrabold text-lg sm:text-xl text-navy-900 tracking-tight">Grow Pack Movers</span>
+            <span class="block text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-crimson-600">Penang Relocation Specialists</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary Navigation">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link px-4 py-2 rounded-lg text-sm font-semibold text-crimson-600 bg-crimson-50 transition">Home</button>
+          <button onclick="navigateTo('services')" data-nav="services" class="nav-link px-4 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-crimson-600 hover:bg-slate-50 transition">Services</button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-link px-4 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-crimson-600 hover:bg-slate-50 transition">About Us</button>
+          <button onclick="navigateTo('blog')" data-nav="blog" class="nav-link px-4 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-crimson-600 hover:bg-slate-50 transition">Blog &amp; Guides</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link px-4 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-crimson-600 hover:bg-slate-50 transition">Contact</button>
+        </nav>
+
+        <!-- Desktop CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <button onclick="navigateTo('contact')" class="hidden sm:inline-flex items-center gap-2 bg-crimson-600 hover:bg-crimson-700 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-md shadow-crimson-600/20 transition transform hover:-translate-y-0.5">
+            <span>Get Free Quote</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </button>
+          <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-slate-200 text-navy-900 hover:bg-slate-100 transition" aria-label="Toggle Menu">
+            <i id="mobileMenuIcon" class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileDrawer" class="hidden lg:hidden bg-white border-t border-slate-200 shadow-lg">
+      <div class="px-4 py-4 space-y-1.5">
+        <button onclick="navigateTo('home'); toggleMobileMenu(false);" data-nav-mobile="home" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-sm font-semibold bg-crimson-50 text-crimson-600">Home</button>
+        <button onclick="navigateTo('services'); toggleMobileMenu(false);" data-nav-mobile="services" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Services</button>
+        <button onclick="navigateTo('about'); toggleMobileMenu(false);" data-nav-mobile="about" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">About Us</button>
+        <button onclick="navigateTo('blog'); toggleMobileMenu(false);" data-nav-mobile="blog" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Blog &amp; Guides</button>
+        <button onclick="navigateTo('contact'); toggleMobileMenu(false);" data-nav-mobile="contact" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Contact</button>
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+          <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20a%20free%20moving%20quote." target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 bg-wa-600 hover:bg-wa-700 text-white font-semibold text-sm py-3 rounded-xl">
+            <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp for Free Quote
+          </a>
+          <a href="tel:+60124183910" class="w-full inline-flex items-center justify-center gap-2 bg-navy-900 text-white font-semibold text-sm py-3 rounded-xl">
+            <i class="fa-solid fa-phone text-xs"></i> Call 012-418 3910
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT VIEWS ==================== -->
+  <main>
+
+    <!-- ============================================================
+         VIEW 1: HOME PAGE
+         ============================================================ -->
+    <div id="view-home" class="page-view active">
+
+      <!-- HERO SECTION -->
+      <section class="hero-bg relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+          <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <!-- Left Hero Copy -->
+            <div class="lg:col-span-7 text-white">
+              <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-gold-400/40 text-gold-400 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-6">
+                <i class="fa-solid fa-star text-xs"></i>
+                <span>Est. 2012 • 4.9★ Google Rated Movers in Penang</span>
+              </div>
+              <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[52px] leading-[1.12] tracking-tight text-white mb-6">
+                Reliable House, Office &amp; International Movers in <span class="text-gold-400">Penang</span>
+              </h1>
+              <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl mb-8">
+                Seamless door-to-door relocation across Penang Island, Seberang Perai, Peninsular Malaysia, and international destinations since 2012. Own fleet, trained in-house crew, and transparent upfront quotes.
+              </p>
+
+              <!-- Dual CTAs -->
+              <div class="flex flex-wrap items-center gap-4 mb-8">
+                <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20a%20free%20moving%20quote." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2.5 bg-wa-600 hover:bg-wa-700 text-white font-bold text-sm sm:text-base px-7 py-4 rounded-xl shadow-lg shadow-wa-600/30 transition transform hover:-translate-y-0.5">
+                  <i class="fa-brands fa-whatsapp text-xl"></i>
+                  <span>WhatsApp for Free Quote</span>
+                </a>
+                <a href="tel:+60124183910" class="inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/25 text-white font-bold text-sm sm:text-base px-7 py-4 rounded-xl transition">
+                  <i class="fa-solid fa-phone text-gold-400"></i>
+                  <span>Call 012-418 3910</span>
+                </a>
+              </div>
+
+              <!-- Quick Trust Bullets -->
+              <div class="flex flex-wrap gap-x-6 gap-y-2.5 text-xs sm:text-sm text-slate-200 font-medium">
+                <span class="inline-flex items-center gap-2"><i class="fa-solid fa-circle-check text-gold-400"></i> Own Fleet &amp; Skilled Crew</span>
+                <span class="inline-flex items-center gap-2"><i class="fa-solid fa-circle-check text-gold-400"></i> Full Protective Wrapping</span>
+                <span class="inline-flex items-center gap-2"><i class="fa-solid fa-circle-check text-gold-400"></i> Zero Hidden Charges</span>
+              </div>
+            </div>
+
+            <!-- Right Floating Quick-Quote Card -->
+            <div class="lg:col-span-5">
+              <div class="bg-white rounded-2xl shadow-2xl border border-slate-200/80 p-6 sm:p-8">
+                <div class="flex items-center justify-between mb-5">
+                  <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-crimson-600">Fast Response</span>
+                    <h2 class="font-display font-extrabold text-xl text-navy-900">Get an Instant Quote</h2>
+                  </div>
+                  <div class="w-10 h-10 rounded-xl bg-emerald-50 text-wa-600 flex items-center justify-center">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                  </div>
+                </div>
+
+                <form id="heroQuoteForm" onsubmit="handleHeroQuote(event)" class="space-y-4">
+                  <div>
+                    <label for="hqType" class="block text-xs font-semibold text-slate-700 mb-1.5">Type of Move</label>
+                    <select id="hqType" required class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-navy-900 focus:bg-white focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/20 outline-none">
+                      <option value="House / Condo Relocation">House / Condo Relocation</option>
+                      <option value="Office / Commercial Moving">Office / Commercial Moving</option>
+                      <option value="International Moving & Freight">International Moving &amp; Freight</option>
+                      <option value="Heavy & Light Machinery Move">Heavy &amp; Light Machinery Move</option>
+                      <option value="Packing & Wooden Crating">Packing &amp; Wooden Crating</option>
+                      <option value="Storage & Exhibition Handling">Storage &amp; Exhibition Handling</option>
+                    </select>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div>
+                      <label for="hqFrom" class="block text-xs font-semibold text-slate-700 mb-1.5">Pickup Area</label>
+                      <input type="text" id="hqFrom" required placeholder="e.g. Bayan Lepas" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-navy-900 focus:bg-white focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/20 outline-none" />
+                    </div>
+                    <div>
+                      <label for="hqTo" class="block text-xs font-semibold text-slate-700 mb-1.5">Drop-off Area</label>
+                      <input type="text" id="hqTo" required placeholder="e.g. George Town / KL" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-navy-900 focus:bg-white focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/20 outline-none" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="hqDate" class="block text-xs font-semibold text-slate-700 mb-1.5">Preferred Moving Date</label>
+                    <input type="date" id="hqDate" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-navy-900 focus:bg-white focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/20 outline-none" />
+                  </div>
+
+                  <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-wa-600 hover:bg-wa-700 text-white font-bold text-sm py-3.5 px-5 rounded-xl shadow-md shadow-wa-600/25 transition transform hover:-translate-y-0.5">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Get Instant WhatsApp Quote</span>
+                  </button>
+                  <p class="text-[11px] text-center text-slate-500">Opens WhatsApp directly to our Penang coordinator (+6012-418 3910). No spam.</p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST METRICS BAR -->
+      <section class="bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-crimson-50 text-crimson-600 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-award text-xl"></i>
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-lg sm:text-xl text-navy-900">Est. 2012</div>
+                <div class="text-xs sm:text-sm text-slate-500">14+ Years Experience</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-amber-50 text-gold-500 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-star text-xl"></i>
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-lg sm:text-xl text-navy-900">4.9★ Rating</div>
+                <div class="text-xs sm:text-sm text-slate-500">Google Verified Reviews</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-slate-100 text-navy-900 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-truck-fast text-xl"></i>
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-lg sm:text-xl text-navy-900">Own Fleet</div>
+                <div class="text-xs sm:text-sm text-slate-500">&amp; Skilled In-House Crew</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-wa-600 flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-earth-asia text-xl"></i>
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-lg sm:text-xl text-navy-900">Full Coverage</div>
+                <div class="text-xs sm:text-sm text-slate-500">Domestic &amp; International</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6-CARD MODERN SERVICES GRID -->
+      <section class="bg-slate-50 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-crimson-600 mb-2">Our Core Capabilities</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mb-4">Complete Moving &amp; Relocation Services</h2>
+            <p class="text-slate-600 text-base">From high-rise condominiums in Penang to full commercial relocations and overseas freight, every move is planned and executed with precision.</p>
+          </div>
+
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+            <!-- Service 1 -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-200 flex flex-col">
+              <div class="-mx-7 -mt-7 mb-5 h-44 overflow-hidden rounded-t-2xl bg-navy-900"><img src="images/branded-boxes.jpg" alt="Wrapped furniture and Grow Pack Movers branded boxes loaded for a house move" loading="lazy" class="w-full h-full object-cover" /></div>
+              <div class="w-12 h-12 rounded-xl bg-crimson-50 text-crimson-600 flex items-center justify-center mb-5">
+                <i class="fa-solid fa-house-chimney text-xl"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">House &amp; Condo Relocation</h3>
+              <p class="text-slate-600 text-sm mb-4">Stress-free residential moves across Penang Island &amp; Seberang Perai for landed homes and high-rise condos.</p>
+              <ul class="space-y-2 text-sm text-slate-600 mb-6 flex-1">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Condo service-lift coordination</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Furniture dismantling &amp; reassembly</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Room-by-room placement</span></li>
+              </ul>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20to%20enquire%20about%20House%20%26%20Condo%20Relocation." target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-bold text-crimson-600 hover:text-crimson-700">
+                <span>Enquire Now</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-200 flex flex-col">
+              <div class="-mx-7 -mt-7 mb-5 h-44 overflow-hidden rounded-t-2xl bg-navy-900"><img src="images/wrapped-furniture.jpg" alt="Crew carrying stretch-wrapped furniture during an office move" loading="lazy" class="w-full h-full object-cover" /></div>
+              <div class="w-12 h-12 rounded-xl bg-crimson-50 text-crimson-600 flex items-center justify-center mb-5">
+                <i class="fa-solid fa-building text-xl"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">Office &amp; Commercial Moving</h3>
+              <p class="text-slate-600 text-sm mb-4">Structured corporate relocations designed to keep your business operations running with minimal downtime.</p>
+              <ul class="space-y-2 text-sm text-slate-600 mb-6 flex-1">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Workstations, cabinets &amp; IT gear</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Weekend &amp; after-hours scheduling</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Labelled departmental packing</span></li>
+              </ul>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20to%20enquire%20about%20Office%20%26%20Commercial%20Moving." target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-bold text-crimson-600 hover:text-crimson-700">
+                <span>Enquire Now</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-200 flex flex-col">
+              <div class="-mx-7 -mt-7 mb-5 h-44 overflow-hidden rounded-t-2xl bg-navy-900"><img src="images/export-wrap.jpg" alt="Machinery wrapped in export-grade foil packing on a pallet" loading="lazy" class="w-full h-full object-cover" /></div>
+              <div class="w-12 h-12 rounded-xl bg-crimson-50 text-crimson-600 flex items-center justify-center mb-5">
+                <i class="fa-solid fa-ship text-xl"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">International Moving &amp; Freight</h3>
+              <p class="text-slate-600 text-sm mb-4">Door-to-door overseas relocation by sea or air with end-to-end customs documentation handled.</p>
+              <ul class="space-y-2 text-sm text-slate-600 mb-6 flex-1">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Export-grade packing &amp; containerization</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Customs clearance &amp; forwarding</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Marine transit insurance options</span></li>
+              </ul>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20to%20enquire%20about%20International%20Moving%20%26%20Freight." target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-bold text-crimson-600 hover:text-crimson-700">
+                <span>Enquire Now</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-200 flex flex-col">
+              <div class="-mx-7 -mt-7 mb-5 h-44 overflow-hidden rounded-t-2xl bg-navy-900"><img src="images/warehouse-handling.jpg" alt="Crew and forklift handling heavy equipment in a warehouse" loading="lazy" class="w-full h-full object-cover" /></div>
+              <div class="w-12 h-12 rounded-xl bg-crimson-50 text-crimson-600 flex items-center justify-center mb-5">
+                <i class="fa-solid fa-gears text-xl"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">Heavy &amp; Light Machinery Moves</h3>
+              <p class="text-slate-600 text-sm mb-4">Specialized rigging and safe transport for industrial, factory, workshop, and commercial machinery.</p>
+              <ul class="space-y-2 text-sm text-slate-600 mb-6 flex-1">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Pre-move site &amp; access assessment</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Heavy-duty skates, straps &amp; tail-lifts</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Precise floor positioning</span></li>
+              </ul>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20to%20enquire%20about%20Heavy%20%26%20Light%20Machinery%20Moves." target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-bold text-crimson-600 hover:text-crimson-700">
+                <span>Enquire Now</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-200 flex flex-col">
+              <div class="-mx-7 -mt-7 mb-5 h-44 overflow-hidden rounded-t-2xl bg-navy-900"><img src="images/wooden-crating.jpg" alt="Crew building a custom wooden crate around machinery" loading="lazy" class="w-full h-full object-cover" /></div>
+              <div class="w-12 h-12 rounded-xl bg-crimson-50 text-crimson-600 flex items-center justify-center mb-5">
+                <i class="fa-solid fa-box-open text-xl"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">Packing &amp; Custom Wooden Crating</h3>
+              <p class="text-slate-600 text-sm mb-4">Multi-layer protection for fragile antiques, glassware, electronics, and high-value commercial cargo.</p>
+              <ul class="space-y-2 text-sm text-slate-600 mb-6 flex-1">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Double-wall cartons &amp; bubble wrap</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Industrial stretch film &amp; blankets</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Bespoke ISPM-15 wooden crating</span></li>
+              </ul>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20to%20enquire%20about%20Packing%20%26%20Custom%20Wooden%20Crating." target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-bold text-crimson-600 hover:text-crimson-700">
+                <span>Enquire Now</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-200 flex flex-col">
+              <div class="-mx-7 -mt-7 mb-5 h-44 overflow-hidden rounded-t-2xl bg-navy-900"><img src="images/warehouse-forklift.jpg" alt="Crew moving a pallet with a forklift in a warehouse" loading="lazy" class="w-full h-full object-cover" /></div>
+              <div class="w-12 h-12 rounded-xl bg-crimson-50 text-crimson-600 flex items-center justify-center mb-5">
+                <i class="fa-solid fa-warehouse text-xl"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">Storage &amp; Exhibition Handling</h3>
+              <p class="text-slate-600 text-sm mb-4">Flexible short- or long-term warehousing plus time-critical logistics for Penang trade shows and events.</p>
+              <ul class="space-y-2 text-sm text-slate-600 mb-6 flex-1">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Clean, monitored storage space</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>Booth &amp; display transport to venues</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-crimson-600 mt-1 text-xs"></i><span>On-schedule tear-down &amp; return</span></li>
+              </ul>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20to%20enquire%20about%20Storage%20%26%20Exhibition%20Handling." target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-bold text-crimson-600 hover:text-crimson-700">
+                <span>Enquire Now</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="text-center mt-12">
+            <button onclick="navigateTo('services')" class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm px-7 py-3.5 rounded-xl transition">
+              <span>Explore All Services &amp; FAQs</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4-STEP MOVING PROCESS TIMELINE -->
+      <section class="bg-white py-20 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-crimson-600 mb-2">Simple &amp; Structured</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mb-4">How Our Moving Process Works</h2>
+            <p class="text-slate-600 text-base">Four clear steps from your first WhatsApp message to settling comfortably into your new space.</p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+            <!-- Step 1 -->
+            <div class="relative bg-slate-50 rounded-2xl border border-slate-200 p-6">
+              <div class="w-10 h-10 rounded-full bg-crimson-600 text-white font-display font-extrabold text-sm flex items-center justify-center mb-4 shadow-md shadow-crimson-600/25">01</div>
+              <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Free Quote &amp; Site Survey</h3>
+              <p class="text-sm text-slate-600">Share your pickup, drop-off, and item list on WhatsApp—or book a complimentary site survey for larger moves.</p>
+            </div>
+            <!-- Step 2 -->
+            <div class="relative bg-slate-50 rounded-2xl border border-slate-200 p-6">
+              <div class="w-10 h-10 rounded-full bg-crimson-600 text-white font-display font-extrabold text-sm flex items-center justify-center mb-4 shadow-md shadow-crimson-600/25">02</div>
+              <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Professional Packing</h3>
+              <p class="text-sm text-slate-600">Our crew arrives on time with cartons, bubble wrap, stretch film, and tools to dismantle and protect every item.</p>
+            </div>
+            <!-- Step 3 -->
+            <div class="relative bg-slate-50 rounded-2xl border border-slate-200 p-6">
+              <div class="w-10 h-10 rounded-full bg-crimson-600 text-white font-display font-extrabold text-sm flex items-center justify-center mb-4 shadow-md shadow-crimson-600/25">03</div>
+              <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Safe Transport &amp; Tracking</h3>
+              <p class="text-sm text-slate-600">Secured loading into our enclosed fleet with direct coordinator updates throughout local, interstate, or overseas transit.</p>
+            </div>
+            <!-- Step 4 -->
+            <div class="relative bg-slate-50 rounded-2xl border border-slate-200 p-6">
+              <div class="w-10 h-10 rounded-full bg-crimson-600 text-white font-display font-extrabold text-sm flex items-center justify-center mb-4 shadow-md shadow-crimson-600/25">04</div>
+              <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Unloading &amp; Setup</h3>
+              <p class="text-sm text-slate-600">We place furniture in your designated rooms, reassemble beds and tables, and clear away used wrapping materials.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY CHOOSE GROW PACK MOVERS (2-COLUMN SPLIT) -->
+      <section class="bg-slate-50 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Visual -->
+            <div class="lg:col-span-5 relative">
+              <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-200 bg-navy-900 aspect-[4/3]">
+                <img
+                  src="images/container-loading.jpg"
+                  alt="Grow Pack Movers crew loading a shipping container in Penang"
+                  class="w-full h-full object-cover"
+                  onerror="this.src='https://placehold.co/800x600/0B132B/FACC15?text=Grow+Pack+Movers+Penang';"
+                />
+              </div>
+              <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:-right-5 bg-navy-900 text-white rounded-2xl p-5 shadow-xl border border-gold-400/30">
+                <div class="text-gold-400 font-display font-extrabold text-2xl">14+ Years</div>
+                <div class="text-xs text-slate-300 font-medium">Serving Penang Homes &amp; Corporates</div>
+              </div>
+            </div>
+
+            <!-- Right 4 Trust Pillars -->
+            <div class="lg:col-span-7">
+              <span class="inline-block text-xs font-bold uppercase tracking-widest text-crimson-600 mb-2">The G.P.M Difference</span>
+              <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mb-4">Why Penang Families &amp; Businesses Trust Grow Pack Movers</h2>
+              <p class="text-slate-600 mb-8">We operate our own fleet and trained manpower—giving you direct accountability from the moment you request a quote until the final box is placed.</p>
+
+              <div class="grid sm:grid-cols-2 gap-6">
+                <div class="bg-white rounded-2xl border border-slate-200 p-5">
+                  <div class="w-10 h-10 rounded-lg bg-crimson-50 text-crimson-600 flex items-center justify-center mb-3">
+                    <i class="fa-solid fa-users-gear"></i>
+                  </div>
+                  <h3 class="font-display font-bold text-base text-navy-900 mb-1.5">Own Transport &amp; In-House Crew</h3>
+                  <p class="text-sm text-slate-600">No unreliable third-party brokers. Dedicated enclosed trucks and experienced movers on every job.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-200 p-5">
+                  <div class="w-10 h-10 rounded-lg bg-crimson-50 text-crimson-600 flex items-center justify-center mb-3">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                  </div>
+                  <h3 class="font-display font-bold text-base text-navy-900 mb-1.5">Transparent Upfront Quotes</h3>
+                  <p class="text-sm text-slate-600">Clear itemised estimates before moving day with zero surprise surcharges or hidden fees.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-200 p-5">
+                  <div class="w-10 h-10 rounded-lg bg-crimson-50 text-crimson-600 flex items-center justify-center mb-3">
+                    <i class="fa-solid fa-shield-halved"></i>
+                  </div>
+                  <h3 class="font-display font-bold text-base text-navy-900 mb-1.5">Protective Wrapping &amp; Insurance</h3>
+                  <p class="text-sm text-slate-600">Multi-layer wrapping for delicate furniture plus marine &amp; transit insurance options for peace of mind.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-200 p-5">
+                  <div class="w-10 h-10 rounded-lg bg-crimson-50 text-crimson-600 flex items-center justify-center mb-3">
+                    <i class="fa-solid fa-handshake"></i>
+                  </div>
+                  <h3 class="font-display font-bold text-base text-navy-900 mb-1.5">Corporate &amp; Sub-Contractor Partner</h3>
+                  <p class="text-sm text-slate-600">Proven track record supporting MNCs, factories, and international relocation partners across Malaysia.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PENANG & NATIONWIDE COVERAGE STRIP -->
+      <section class="bg-white py-16 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-crimson-600 mb-2">Service Coverage</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 mb-3">Areas We Cover Daily</h2>
+          <p class="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto mb-8">Based in Ayer Itam, our teams serve all major Penang Island &amp; Seberang Perai neighbourhoods, plus scheduled interstate and international routes.</p>
+
+          <div class="flex flex-wrap justify-center gap-2.5 max-w-4xl mx-auto">
+            <span class="px-4 py-2 rounded-full bg-slate-100 hover:bg-crimson-50 hover:text-crimson-600 border border-slate-200 text-sm font-semibold text-navy-800 transition">George Town</span>
+            <span class="px-4 py-2 rounded-full bg-slate-100 hover:bg-crimson-50 hover:text-crimson-600 border border-slate-200 text-sm font-semibold text-navy-800 transition">Ayer Itam</span>
+            <span class="px-4 py-2 rounded-full bg-slate-100 hover:bg-crimson-50 hover:text-crimson-600 border border-slate-200 text-sm font-semibold text-navy-800 transition">Bayan Lepas</span>
+            <span class="px-4 py-2 rounded-full bg-slate-100 hover:bg-crimson-50 hover:text-crimson-600 border border-slate-200 text-sm font-semibold text-navy-800 transition">Gelugor</span>
+            <span class="px-4 py-2 rounded-full bg-slate-100 hover:bg-crimson-50 hover:text-crimson-600 border border-slate-200 text-sm font-semibold text-navy-800 transition">Tanjung Tokong</span>
+            <span class="px-4 py-2 rounded-full bg-slate-100 hover:bg-crimson-50 hover:text-crimson-600 border border-slate-200 text-sm font-semibold text-navy-800 transition">Tanjung Bungah</span>
+            <span class="px-4 py-2 rounded-full bg-slate-100 hover:bg-crimson-50 hover:text-crimson-600 border border-slate-200 text-sm font-semibold text-navy-800 transition">Butterworth</span>
+            <span class="px-4 py-2 rounded-full bg-slate-100 hover:bg-crimson-50 hover:text-crimson-600 border border-slate-200 text-sm font-semibold text-navy-800 transition">Bukit Mertajam</span>
+            <span class="px-4 py-2 rounded-full bg-slate-100 hover:bg-crimson-50 hover:text-crimson-600 border border-slate-200 text-sm font-semibold text-navy-800 transition">Batu Kawan</span>
+            <span class="px-4 py-2 rounded-full bg-slate-100 hover:bg-crimson-50 hover:text-crimson-600 border border-slate-200 text-sm font-semibold text-navy-800 transition">Kuala Lumpur / Selangor</span>
+            <span class="px-4 py-2 rounded-full bg-crimson-50 border border-crimson-600/30 text-sm font-bold text-crimson-600">Interstate &amp; International</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- REAL JOB PHOTO GALLERY -->
+      <section class="bg-white py-20 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-crimson-600 mb-2">Our Work</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mb-4">Real Moves by Our Penang Crew</h2>
+            <p class="text-slate-600 text-base">Our own trucks, uniformed crew and careful packing, on actual jobs.</p>
+          </div>
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+            <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-navy-900 aspect-[4/3]">
+              <img src="images/truck-rear.jpg" alt="Grow Pack Movers enclosed truck with tail-lift at a Penang apartment" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-navy-900 aspect-[4/3]">
+              <img src="images/container-loading.jpg" alt="Crew loading household goods into a shipping container" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-navy-900 aspect-[4/3]">
+              <img src="images/branded-boxes.jpg" alt="Grow Pack Movers branded boxes and wrapped furniture inside a container" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-navy-900 aspect-[4/3]">
+              <img src="images/crew-group.jpg" alt="The Grow Pack Movers in-house crew in company uniform" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-navy-900 aspect-[4/3]">
+              <img src="images/wrapped-furniture.jpg" alt="Two movers carrying a stretch-wrapped furniture piece" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-navy-900 aspect-[4/3]">
+              <img src="images/warehouse-handling.jpg" alt="Crew handling heavy cargo in a warehouse" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-navy-900 aspect-[4/3]">
+              <img src="images/export-wrap.jpg" alt="Foil export wrapping on machinery" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-navy-900 aspect-[4/3]">
+              <img src="images/wooden-crating.jpg" alt="Custom wooden crating for machinery" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CUSTOMER TESTIMONIALS -->
+      <section class="bg-slate-50 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-crimson-600 mb-2">Customer Reviews</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mb-4">Trusted by Customers Across Penang</h2>
+            <p class="text-slate-600 text-base">Real feedback from customers who relocated with Grow Pack Movers.</p>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col">
+              <div class="text-gold-500 text-sm tracking-wide mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">"Great job by Mr.Letchu, team Kumar and boys. Recommended, my move in and out needed long pushing from house to loading bay, vice versa they handled with patient. All item packed perfectly and delivered with care."</p>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                <div class="w-10 h-10 rounded-full bg-navy-900 text-gold-400 font-bold text-sm flex items-center justify-center">RK</div>
+                <div class="font-bold text-sm text-navy-900">Raj Kumar</div>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col">
+              <div class="text-gold-500 text-sm tracking-wide mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">"Thank you, Grow Pack Movers, for such a fantastic experience! I highly recommend their services to anyone looking for a reliable and professional moving team."</p>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                <div class="w-10 h-10 rounded-full bg-crimson-600 text-white font-bold text-sm flex items-center justify-center">JT</div>
+                <div class="font-bold text-sm text-navy-900">Joey Ting</div>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col">
+              <div class="text-gold-500 text-sm tracking-wide mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">"Very satisfied with their service, careful and efficient. All things wrapped properly beforehand and transported smoothly and finished with short amount of time. Highly recommended"</p>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                <div class="w-10 h-10 rounded-full bg-emerald-700 text-white font-bold text-sm flex items-center justify-center">MT</div>
+                <div class="font-bold text-sm text-navy-900">Michael Teoh</div>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col">
+              <div class="text-gold-500 text-sm tracking-wide mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">"6 stars if it was possible. Excellent service by Mr. Kumar and team. They made sure every item was well packed, sealed, itemized. Even the whole mountain bike was shrink wrapped with cling film. Very fast, experienced professionals. Super impressed."</p>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                <div class="w-10 h-10 rounded-full bg-navy-900 text-gold-400 font-bold text-sm flex items-center justify-center">SC</div>
+                <div class="font-bold text-sm text-navy-900">Steven Chan</div>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col">
+              <div class="text-gold-500 text-sm tracking-wide mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">"Highly recommended. In less than 4 hours, they completed their job flawlessly. The crews are damn strong, carry heavy load like nothing. I know I couldn’t do that."</p>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                <div class="w-10 h-10 rounded-full bg-crimson-600 text-white font-bold text-sm flex items-center justify-center">AR</div>
+                <div class="font-bold text-sm text-navy-900">Abdul Rahman</div>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col">
+              <div class="text-gold-500 text-sm tracking-wide mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">"Thank you so much for helping with the move today. You guys are fast, neat, clean and really take a lot of care on my stuff. Making sure no damage and arranging it according to our needs."</p>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                <div class="w-10 h-10 rounded-full bg-emerald-700 text-white font-bold text-sm flex items-center justify-center">MA</div>
+                <div class="font-bold text-sm text-navy-900">Muhd Azfar</div>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col">
+              <div class="text-gold-500 text-sm tracking-wide mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">"Engaged with grow pack movers for my recent move, very satisfied with their prompt services."</p>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                <div class="w-10 h-10 rounded-full bg-navy-900 text-gold-400 font-bold text-sm flex items-center justify-center">CY</div>
+                <div class="font-bold text-sm text-navy-900">Chye Yuen Tay</div>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col">
+              <div class="text-gold-500 text-sm tracking-wide mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">"Gives you confidence at each step of the way. Assesses what you are moving, gives you a clear quote, shows patience in wrapping things up, more concerned than you are about the well-being of your furniture, removes waste wrapping after the job is done. Clear value for money spent."</p>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                <div class="w-10 h-10 rounded-full bg-crimson-600 text-white font-bold text-sm flex items-center justify-center">LY</div>
+                <div class="font-bold text-sm text-navy-900">Liang Yik Lim</div>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col">
+              <div class="text-gold-500 text-sm tracking-wide mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">"The professional level in moving proficiency is too high! Friendly and helpful movers! Thumbs up for the team!"</p>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                <div class="w-10 h-10 rounded-full bg-emerald-700 text-white font-bold text-sm flex items-center justify-center">AZ</div>
+                <div class="font-bold text-sm text-navy-900">Aznira Zulaikha</div>
+              </div>
+            </div>
+          </div>
+          <div class="text-center mt-12">
+            <a href="https://www.google.com/search?q=grow+pack+movers&amp;ie=UTF-8#lrd=0x304ac3c16711aac9:0xbaf0978c1288fb91,1,,,," target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 bg-white hover:bg-slate-100 border border-slate-300 text-navy-900 font-bold text-sm px-7 py-3.5 rounded-xl shadow-sm transition">
+              <i class="fa-brands fa-google text-crimson-600"></i>
+              <span>Read All Reviews on Google</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL CTA BANNER -->
+      <section class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="sub-hero-bg rounded-3xl p-8 sm:p-14 text-center text-white shadow-2xl relative overflow-hidden">
+            <h2 class="font-display font-extrabold text-2xl sm:text-4xl mb-4">Planning a Move in Penang? Get Your Free Quote Today.</h2>
+            <p class="text-slate-200 text-sm sm:text-base max-w-2xl mx-auto mb-8">
+              Message us your pickup location, drop-off location, and preferred date on WhatsApp for a fast, transparent estimate with zero obligation.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 mb-6">
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20a%20free%20moving%20quote." target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 bg-wa-600 hover:bg-wa-700 text-white font-bold text-sm sm:text-base px-7 py-4 rounded-xl shadow-lg transition">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>WhatsApp 012-418 3910</span>
+              </a>
+              <a href="tel:+6048260407" class="inline-flex items-center gap-2.5 bg-white text-navy-900 hover:bg-slate-100 font-bold text-sm sm:text-base px-7 py-4 rounded-xl transition">
+                <i class="fa-solid fa-phone text-crimson-600"></i>
+                <span>Office: 04-826 0407</span>
+              </a>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300">
+              <i class="fa-solid fa-location-dot text-gold-400 mr-1"></i>
+              Complex Farlim, Block 6 Floor 5 Unit 15, Lebuhraya Thean Teik, 11500 Ayer Itam, Penang
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         VIEW 2: SERVICES PAGE
+         ============================================================ -->
+    <div id="view-services" class="page-view">
+      <!-- Dark Banner Header -->
+      <section class="sub-hero-bg text-white py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-gold-400 mb-3">Grow Pack Movers Sdn Bhd</span>
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl mb-4">Complete Relocation &amp; Moving Solutions in Penang</h1>
+          <p class="text-slate-200 max-w-2xl mx-auto text-base sm:text-lg">Tailored residential, commercial, industrial, and international moving packages backed by our own fleet and trained crew since 2012.</p>
+        </div>
+      </section>
+
+      <!-- Detailed Service Cards -->
+      <section class="bg-slate-50 py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <!-- Item 1 -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-10 shadow-sm grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7">
+              <span class="text-xs font-bold uppercase tracking-wider text-crimson-600">01 • Residential</span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 mt-1 mb-3">House &amp; Condo Relocation</h2>
+              <p class="text-slate-600 text-sm sm:text-base mb-5">Whether you are moving out of a high-rise condo in Bayan Lepas or a double-storey terrace in George Town, we manage every detail from protective wrapping to room-by-room placement.</p>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20a%20quote%20for%20House%20%26%20Condo%20Relocation." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-wa-600 hover:bg-wa-700 text-white font-semibold text-sm px-6 py-3 rounded-xl transition">
+                <i class="fa-brands fa-whatsapp text-base"></i> Enquire House Moving
+              </a>
+            </div>
+            <div class="lg:col-span-5 bg-slate-50 rounded-xl border border-slate-200 p-6">
+              <div class="-mx-6 -mt-6 mb-5 h-44 overflow-hidden rounded-t-xl bg-navy-900"><img src="images/branded-boxes.jpg" alt="Wrapped furniture and Grow Pack Movers branded boxes loaded for a house move" loading="lazy" class="w-full h-full object-cover" /></div>
+              <h3 class="font-display font-bold text-sm uppercase tracking-wider text-navy-900 mb-3">What's Included</h3>
+              <ul class="space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Dedicated enclosed moving vehicle &amp; trained crew</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Dismantling &amp; reassembly of beds, tables &amp; wardrobes</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Protective stretch film &amp; blanket wrapping</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Condo management lift-slot scheduling support</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-10 shadow-sm grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7">
+              <span class="text-xs font-bold uppercase tracking-wider text-crimson-600">02 • Commercial</span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 mt-1 mb-3">Office &amp; Commercial Relocation</h2>
+              <p class="text-slate-600 text-sm sm:text-base mb-5">Minimize operational disruption with an organised weekend or after-hours move. We relocate corporate offices, retail shops, and commercial fixtures across Penang and nationwide.</p>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20a%20quote%20for%20Office%20%26%20Commercial%20Relocation." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-wa-600 hover:bg-wa-700 text-white font-semibold text-sm px-6 py-3 rounded-xl transition">
+                <i class="fa-brands fa-whatsapp text-base"></i> Enquire Office Relocation
+              </a>
+            </div>
+            <div class="lg:col-span-5 bg-slate-50 rounded-xl border border-slate-200 p-6">
+              <div class="-mx-6 -mt-6 mb-5 h-44 overflow-hidden rounded-t-xl bg-navy-900"><img src="images/wrapped-furniture.jpg" alt="Crew carrying stretch-wrapped furniture during an office move" loading="lazy" class="w-full h-full object-cover" /></div>
+              <h3 class="font-display font-bold text-sm uppercase tracking-wider text-navy-900 mb-3">What's Included</h3>
+              <ul class="space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Pre-move site survey &amp; floor-plan tagging</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Anti-static wrapping for monitors, PCs &amp; servers</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Modular workstation dismantling &amp; setup</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Flexible night or weekend execution</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-10 shadow-sm grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7">
+              <span class="text-xs font-bold uppercase tracking-wider text-crimson-600">03 • Global</span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 mt-1 mb-3">International Moving &amp; Freight Forwarding</h2>
+              <p class="text-slate-600 text-sm sm:text-base mb-5">Relocating overseas from Penang or shipping personal effects into Malaysia? We handle export-grade packing, sea/air freight booking, customs clearance, and marine insurance.</p>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20a%20quote%20for%20International%20Moving%20%26%20Freight." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-wa-600 hover:bg-wa-700 text-white font-semibold text-sm px-6 py-3 rounded-xl transition">
+                <i class="fa-brands fa-whatsapp text-base"></i> Enquire International Move
+              </a>
+            </div>
+            <div class="lg:col-span-5 bg-slate-50 rounded-xl border border-slate-200 p-6">
+              <div class="-mx-6 -mt-6 mb-5 h-44 overflow-hidden rounded-t-xl bg-navy-900"><img src="images/export-wrap.jpg" alt="Machinery wrapped in export-grade foil packing on a pallet" loading="lazy" class="w-full h-full object-cover" /></div>
+              <h3 class="font-display font-bold text-sm uppercase tracking-wider text-navy-900 mb-3">What's Included</h3>
+              <ul class="space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Door-to-door sea (FCL/LCL) &amp; air freight</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Complete customs documentation &amp; clearance</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Export-compliant packing &amp; inventory list</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Comprehensive marine transit insurance</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-10 shadow-sm grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7">
+              <span class="text-xs font-bold uppercase tracking-wider text-crimson-600">04 • Industrial</span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 mt-1 mb-3">Heavy &amp; Light Machinery Moves</h2>
+              <p class="text-slate-600 text-sm sm:text-base mb-5">Safe relocation of factory equipment, workshop machinery, commercial kitchen units, and safes across Penang's Bayan Lepas FIZ, Prai, and Batu Kawan industrial zones.</p>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20a%20quote%20for%20Heavy%20%26%20Light%20Machinery%20Moves." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-wa-600 hover:bg-wa-700 text-white font-semibold text-sm px-6 py-3 rounded-xl transition">
+                <i class="fa-brands fa-whatsapp text-base"></i> Enquire Machinery Move
+              </a>
+            </div>
+            <div class="lg:col-span-5 bg-slate-50 rounded-xl border border-slate-200 p-6">
+              <div class="-mx-6 -mt-6 mb-5 h-44 overflow-hidden rounded-t-xl bg-navy-900"><img src="images/warehouse-handling.jpg" alt="Crew and forklift handling heavy equipment in a warehouse" loading="lazy" class="w-full h-full object-cover" /></div>
+              <h3 class="font-display font-bold text-sm uppercase tracking-wider text-navy-900 mb-3">What's Included</h3>
+              <ul class="space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>On-site technical &amp; route survey</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Heavy-duty skates, pallet jacks &amp; rigging</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Secured lashing &amp; shock-safe transport</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Accurate floor placement at destination</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-10 shadow-sm grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7">
+              <span class="text-xs font-bold uppercase tracking-wider text-crimson-600">05 • Protection</span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 mt-1 mb-3">Packing &amp; Custom Wooden Crating</h2>
+              <p class="text-slate-600 text-sm sm:text-base mb-5">Protect high-value fragile goods, artworks, marble tops, and export machinery with industrial-grade packing materials and custom-built wooden casings.</p>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20a%20quote%20for%20Packing%20%26%20Custom%20Wooden%20Crating." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-wa-600 hover:bg-wa-700 text-white font-semibold text-sm px-6 py-3 rounded-xl transition">
+                <i class="fa-brands fa-whatsapp text-base"></i> Enquire Packing &amp; Crating
+              </a>
+            </div>
+            <div class="lg:col-span-5 bg-slate-50 rounded-xl border border-slate-200 p-6">
+              <div class="-mx-6 -mt-6 mb-5 h-44 overflow-hidden rounded-t-xl bg-navy-900"><img src="images/wooden-crating.jpg" alt="Crew building a custom wooden crate around machinery" loading="lazy" class="w-full h-full object-cover" /></div>
+              <h3 class="font-display font-bold text-sm uppercase tracking-wider text-navy-900 mb-3">What's Included</h3>
+              <ul class="space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Heavy-duty double-wall corrugated boxes</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Bubble wrap, corrugated rolls &amp; stretch film</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Custom-measured wooden crates &amp; pallets</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Optional full unpacking &amp; debris removal</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-10 shadow-sm grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7">
+              <span class="text-xs font-bold uppercase tracking-wider text-crimson-600">06 • Logistics</span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 mt-1 mb-3">Storage &amp; Exhibition Handling</h2>
+              <p class="text-slate-600 text-sm sm:text-base mb-5">Need safe storage while renovating or waiting for keys? Planning a trade booth at Setia SPICE or a Penang hotel? We provide secure warehousing and punctual event handling.</p>
+              <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20a%20quote%20for%20Storage%20%26%20Exhibition%20Handling." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-wa-600 hover:bg-wa-700 text-white font-semibold text-sm px-6 py-3 rounded-xl transition">
+                <i class="fa-brands fa-whatsapp text-base"></i> Enquire Storage &amp; Events
+              </a>
+            </div>
+            <div class="lg:col-span-5 bg-slate-50 rounded-xl border border-slate-200 p-6">
+              <div class="-mx-6 -mt-6 mb-5 h-44 overflow-hidden rounded-t-xl bg-navy-900"><img src="images/warehouse-forklift.jpg" alt="Crew moving a pallet with a forklift in a warehouse" loading="lazy" class="w-full h-full object-cover" /></div>
+              <h3 class="font-display font-bold text-sm uppercase tracking-wider text-navy-900 mb-3">What's Included</h3>
+              <ul class="space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Short-term &amp; long-term clean storage</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Itemised inventory tracking</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Time-specific exhibition booth delivery</span></li>
+                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-crimson-600 mt-0.5"></i><span>Post-event dismantling &amp; return transport</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ ACCORDION -->
+      <section class="bg-white py-20 border-t border-slate-200">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-12">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-crimson-600 mb-2">Common Questions</span>
+            <h2 class="font-display font-extrabold text-3xl text-navy-900">Frequently Asked Questions</h2>
+          </div>
+
+          <div class="space-y-3.5" id="faqList">
+            <!-- FAQ 1 -->
+            <div class="border border-slate-200 rounded-2xl overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-navy-900 hover:bg-slate-50 transition">
+                <span>1. Do I need to book the condo service lift before moving day in Penang?</span>
+                <i class="fa-solid fa-chevron-down text-crimson-600 text-sm transition-transform duration-200"></i>
+              </button>
+              <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                Yes. Most high-rise condominiums in Penang (such as in Bayan Lepas, Gelugor, and Tanjung Tokong) require residents to apply for a moving permit and book the service lift 3 to 7 days in advance. Once you confirm your time slot with management, we schedule our crew to arrive promptly so you stay well within your approved hours.
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="border border-slate-200 rounded-2xl overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-navy-900 hover:bg-slate-50 transition">
+                <span>2. Do you provide packing boxes, bubble wrap, and stretch film?</span>
+                <i class="fa-solid fa-chevron-down text-crimson-600 text-sm transition-transform duration-200"></i>
+              </button>
+              <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                Yes. We can supply heavy-duty carton boxes ahead of your move if you prefer to pack personal items yourself, or you can opt for our full packing &amp; wrapping service where our crew brings all cartons, bubble wrap, stretch film, and custom crating materials on moving day.
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="border border-slate-200 rounded-2xl overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-navy-900 hover:bg-slate-50 transition">
+                <span>3. How long does an interstate move from Penang to Kuala Lumpur or Selangor take?</span>
+                <i class="fa-solid fa-chevron-down text-crimson-600 text-sm transition-transform duration-200"></i>
+              </button>
+              <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                For dedicated full-load moves between Penang and Klang Valley (KL/Selangor), pickup and delivery are typically completed within 1 to 2 days depending on your loading volume and condo access hours. Consolidated shared-load options are also available for smaller shipments.
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="border border-slate-200 rounded-2xl overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-navy-900 hover:bg-slate-50 transition">
+                <span>4. Is marine or transit insurance available for domestic and international moves?</span>
+                <i class="fa-solid fa-chevron-down text-crimson-600 text-sm transition-transform duration-200"></i>
+              </button>
+              <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                Yes. We offer optional transit and marine insurance coverage for both domestic and international relocations so high-value household goods, office equipment, and machinery are protected throughout the journey.
+              </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="border border-slate-200 rounded-2xl overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between gap-4 p-5 text-left font-display font-bold text-navy-900 hover:bg-slate-50 transition">
+                <span>5. How is my moving quote calculated?</span>
+                <i class="fa-solid fa-chevron-down text-crimson-600 text-sm transition-transform duration-200"></i>
+              </button>
+              <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                Quotes are based on four transparent factors: total volume of items, distance between pickup and drop-off, property access (ground floor vs. lift/stairs), and any add-ons like full packing or furniture dismantling. Send us a quick WhatsApp message or photos for a clear upfront estimate.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         VIEW 3: ABOUT US PAGE
+         ============================================================ -->
+    <div id="view-about" class="page-view">
+      <section class="sub-hero-bg text-white py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-gold-400 mb-3">Company Profile</span>
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl mb-4">About Grow Pack Movers Sdn Bhd</h1>
+          <p class="text-slate-200 max-w-2xl mx-auto text-base sm:text-lg">Registered in Malaysia since 2012 (Reg: 201201019912 / 1004404-X), delivering dependable residential, commercial, and international relocations from Penang.</p>
+        </div>
+      </section>
+
+      <section class="bg-white py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-12 items-center mb-20">
+            <div class="lg:col-span-7">
+              <span class="text-xs font-bold uppercase tracking-widest text-crimson-600">Our Story</span>
+              <h2 class="font-display font-extrabold text-3xl text-navy-900 mt-2 mb-5">Penang's Dedicated Relocation Partner Since 2012</h2>
+              <p class="text-slate-600 leading-relaxed mb-4">
+                Headquartered at <strong>Complex Farlim, Ayer Itam, Penang</strong>, <strong>Grow Pack Movers Sdn Bhd</strong> (Company Reg: <strong>201201019912 / 1004404-X</strong>) was established to raise the standard of local and international moving services in Northern Malaysia.
+              </p>
+              <p class="text-slate-600 leading-relaxed mb-4">
+                Led by Director <strong>Mr. Letchumanan</strong>, our company combines hands-on operational leadership with our own enclosed fleet and trained in-house crew. Whether we are relocating a family home in Penang, shifting an entire corporate office over a weekend, or crating industrial machinery for overseas freight, we treat every shipment with care and accountability.
+              </p>
+              <p class="text-slate-600 leading-relaxed">
+                Beyond direct residential and corporate clients, Grow Pack Movers is also a trusted <strong>sub-contractor and local execution partner</strong> for major logistics firms and international relocation networks operating in Penang and Peninsular Malaysia.
+              </p>
+            </div>
+            <div class="lg:col-span-5">
+              <div class="bg-navy-900 text-white rounded-3xl p-8 shadow-xl space-y-6">
+                <div class="border-b border-white/10 pb-5">
+                  <div class="text-xs uppercase tracking-wider text-slate-400">Registered Company Name</div>
+                  <div class="font-display font-bold text-lg text-white mt-1">Grow Pack Movers Sdn Bhd</div>
+                </div>
+                <div class="border-b border-white/10 pb-5">
+                  <div class="text-xs uppercase tracking-wider text-slate-400">SSM Registration No.</div>
+                  <div class="font-display font-bold text-lg text-gold-400 mt-1">201201019912 (1004404-X)</div>
+                </div>
+                <div class="border-b border-white/10 pb-5">
+                  <div class="text-xs uppercase tracking-wider text-slate-400">Director</div>
+                  <div class="font-display font-bold text-lg text-white mt-1">Mr. Letchumanan</div>
+                </div>
+                <div>
+                  <div class="text-xs uppercase tracking-wider text-slate-400">Head Office</div>
+                  <div class="text-sm text-slate-200 mt-1">Complex Farlim, Block 6 Floor 5 Unit 15, Lebuhraya Thean Teik, 11500 Ayer Itam, Penang</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Our Crew & Fleet -->
+          <div class="mb-20">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+              <span class="text-xs font-bold uppercase tracking-widest text-crimson-600">Crew &amp; Fleet</span>
+              <h2 class="font-display font-extrabold text-3xl text-navy-900 mt-2">Our Own Trucks, Our Own Team</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+              <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-navy-900 aspect-[4/3]"><img src="images/crew-group.jpg" alt="The Grow Pack Movers in-house crew in uniform" loading="lazy" class="w-full h-full object-cover" /></div>
+              <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-navy-900 aspect-[4/3]"><img src="images/fleet-two-trucks.jpg" alt="Two enclosed Grow Pack Movers trucks parked side by side" loading="lazy" class="w-full h-full object-cover" /></div>
+              <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-navy-900 aspect-[4/3]"><img src="images/truck-rear.jpg" alt="Grow Pack Movers truck with tail-lift" loading="lazy" class="w-full h-full object-cover" /></div>
+            </div>
+          </div>
+
+          <!-- Vision, Mission, Quality Statement -->
+          <div class="grid md:grid-cols-3 gap-7">
+            <div class="bg-slate-50 rounded-2xl border border-slate-200 p-7">
+              <div class="w-11 h-11 rounded-xl bg-crimson-600 text-white flex items-center justify-center mb-4">
+                <i class="fa-solid fa-eye"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">Our Vision</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">To be Penang's most trusted and recommended door-to-door relocation partner for families, corporations, and international freight clients.</p>
+            </div>
+            <div class="bg-slate-50 rounded-2xl border border-slate-200 p-7">
+              <div class="w-11 h-11 rounded-xl bg-crimson-600 text-white flex items-center justify-center mb-4">
+                <i class="fa-solid fa-bullseye"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">Our Mission</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">To deliver punctual, damage-free, and transparently priced moving solutions through continuous crew training, quality packing materials, and dedicated customer support.</p>
+            </div>
+            <div class="bg-slate-50 rounded-2xl border border-slate-200 p-7">
+              <div class="w-11 h-11 rounded-xl bg-crimson-600 text-white flex items-center justify-center mb-4">
+                <i class="fa-solid fa-medal"></i>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">Quality Statement</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Every item—from a family heirloom to sensitive office IT equipment—is wrapped, loaded, and delivered under strict safety protocols with zero shortcuts.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         VIEW 4: BLOG & GUIDES PAGE
+         ============================================================ -->
+    <div id="view-blog" class="page-view">
+      <section class="sub-hero-bg text-white py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-gold-400 mb-3">Moving Tips &amp; Resources</span>
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl mb-4">Penang Relocation Blog &amp; Guides</h1>
+          <p class="text-slate-200 max-w-2xl mx-auto text-base sm:text-lg">Practical checklists and local insights to help you plan a smoother house, condo, or office move in Penang.</p>
+        </div>
+      </section>
+
+      <section class="bg-slate-50 py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid md:grid-cols-3 gap-8">
+            <!-- Article 1 -->
+            <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+              <div class="h-48 bg-navy-900 overflow-hidden">
+                <img src="images/crew-group.jpg" alt="Grow Pack Movers crew, house movers in Penang" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/800x500/0B132B/FFFFFF?text=Penang+Moving+Checklist';" />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <div class="flex items-center gap-3 text-xs text-slate-500 mb-3">
+                  <span class="bg-crimson-50 text-crimson-600 font-bold px-2.5 py-1 rounded-full">Moving Guide</span>
+                  <span>5 min read</span>
+                </div>
+                <h2 class="font-display font-bold text-lg text-navy-900 mb-2.5 leading-snug">How to Choose Reliable House Movers in Penang (2026 Checklist)</h2>
+                <p class="text-sm text-slate-600 mb-5 flex-1">Avoid last-minute cancellations and hidden fees. Here are the 5 essential checks before booking a Penang moving company.</p>
+                <button onclick="openArticle(0)" class="inline-flex items-center gap-2 text-sm font-bold text-crimson-600 hover:text-crimson-700">
+                  <span>Read Full Guide</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Article 2 -->
+            <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+              <div class="h-48 bg-navy-900 overflow-hidden">
+                <img src="images/truck-rear.jpg" alt="Moving truck with tail-lift at a Penang condominium" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/800x500/0B132B/FFFFFF?text=Penang+Condo+Rules';" />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <div class="flex items-center gap-3 text-xs text-slate-500 mb-3">
+                  <span class="bg-crimson-50 text-crimson-600 font-bold px-2.5 py-1 rounded-full">Condo Tips</span>
+                  <span>4 min read</span>
+                </div>
+                <h2 class="font-display font-bold text-lg text-navy-900 mb-2.5 leading-snug">Moving Into a Penang High-Rise Condo? 5 Management Rules to Check First</h2>
+                <p class="text-sm text-slate-600 mb-5 flex-1">From refundable deposits and service lift padding to weekend restrictions, prepare these 5 items before moving day.</p>
+                <button onclick="openArticle(1)" class="inline-flex items-center gap-2 text-sm font-bold text-crimson-600 hover:text-crimson-700">
+                  <span>Read Full Guide</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Article 3 -->
+            <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+              <div class="h-48 bg-navy-900 overflow-hidden">
+                <img src="images/wrapped-furniture.jpg" alt="Movers carrying wrapped furniture during an office relocation" class="w-full h-full object-cover hover:scale-105 transition duration-300" onerror="this.src='https://placehold.co/800x500/0B132B/FFFFFF?text=Office+Relocation+Guide';" />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <div class="flex items-center gap-3 text-xs text-slate-500 mb-3">
+                  <span class="bg-crimson-50 text-crimson-600 font-bold px-2.5 py-1 rounded-full">Corporate</span>
+                  <span>5 min read</span>
+                </div>
+                <h2 class="font-display font-bold text-lg text-navy-900 mb-2.5 leading-snug">Office Relocation in Penang: How to Move Over a Weekend With Zero Downtime</h2>
+                <p class="text-sm text-slate-600 mb-5 flex-1">A practical Friday-to-Monday timeline for IT equipment, workstation labelling, and smooth commercial handovers.</p>
+                <button onclick="openArticle(2)" class="inline-flex items-center gap-2 text-sm font-bold text-crimson-600 hover:text-crimson-700">
+                  <span>Read Full Guide</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         VIEW 5: CONTACT PAGE
+         ============================================================ -->
+    <div id="view-contact" class="page-view">
+      <section class="sub-hero-bg text-white py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-gold-400 mb-3">Fast &amp; Transparent</span>
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl mb-4">Request Your Free Moving Quote</h1>
+          <p class="text-slate-200 max-w-2xl mx-auto text-base sm:text-lg">Fill in your moving details below to send an instant formatted WhatsApp quote request to our Penang team, or call us directly.</p>
+        </div>
+      </section>
+
+      <section class="bg-slate-50 py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <!-- Left: Interactive Quote Form -->
+            <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-7 sm:p-10 shadow-sm">
+              <h2 class="font-display font-extrabold text-2xl text-navy-900 mb-2">Instant WhatsApp Quote Form</h2>
+              <p class="text-sm text-slate-600 mb-6">Complete the form below—clicking submit will open WhatsApp with your details neatly formatted for our coordinator.</p>
+
+              <form id="contactQuoteForm" onsubmit="handleContactQuote(event)" class="space-y-4">
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="cqName" class="block text-xs font-semibold text-slate-700 mb-1.5">Your Name *</label>
+                    <input type="text" id="cqName" required placeholder="e.g. Alex Tan" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm focus:bg-white focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/20 outline-none" />
+                  </div>
+                  <div>
+                    <label for="cqPhone" class="block text-xs font-semibold text-slate-700 mb-1.5">Phone / WhatsApp *</label>
+                    <input type="tel" id="cqPhone" required placeholder="e.g. 012-345 6789" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm focus:bg-white focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/20 outline-none" />
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="cqType" class="block text-xs font-semibold text-slate-700 mb-1.5">Type of Move *</label>
+                    <select id="cqType" required class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm focus:bg-white focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/20 outline-none">
+                      <option value="House / Condo Relocation">House / Condo Relocation</option>
+                      <option value="Office / Commercial Moving">Office / Commercial Moving</option>
+                      <option value="International Moving & Freight">International Moving &amp; Freight</option>
+                      <option value="Heavy & Light Machinery Move">Heavy &amp; Light Machinery Move</option>
+                      <option value="Packing & Wooden Crating">Packing &amp; Wooden Crating</option>
+                      <option value="Storage & Exhibition Handling">Storage &amp; Exhibition Handling</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="cqDate" class="block text-xs font-semibold text-slate-700 mb-1.5">Preferred Moving Date</label>
+                    <input type="date" id="cqDate" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm focus:bg-white focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/20 outline-none" />
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="cqFrom" class="block text-xs font-semibold text-slate-700 mb-1.5">Pickup Area / Condo *</label>
+                    <input type="text" id="cqFrom" required placeholder="e.g. Bayan Lepas" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm focus:bg-white focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/20 outline-none" />
+                  </div>
+                  <div>
+                    <label for="cqTo" class="block text-xs font-semibold text-slate-700 mb-1.5">Drop-off Area *</label>
+                    <input type="text" id="cqTo" required placeholder="e.g. George Town / Butterworth" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm focus:bg-white focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/20 outline-none" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="cqNotes" class="block text-xs font-semibold text-slate-700 mb-1.5">Main Items / Special Requirements (Optional)</label>
+                  <textarea id="cqNotes" rows="3" placeholder="e.g. 3-bedroom condo, need wrapping for fridge, sofa, and dismantling for 2 beds" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm focus:bg-white focus:border-crimson-600 focus:ring-2 focus:ring-crimson-600/20 outline-none"></textarea>
+                </div>
+
+                <button type="submit" class="w-full inline-flex items-center justify-center gap-2.5 bg-wa-600 hover:bg-wa-700 text-white font-bold text-base py-4 px-6 rounded-xl shadow-lg shadow-wa-600/25 transition">
+                  <i class="fa-brands fa-whatsapp text-xl"></i>
+                  <span>Send Quote Request via WhatsApp</span>
+                </button>
+              </form>
+            </div>
+
+            <!-- Right: Head Office Details + Google Map -->
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm space-y-5">
+                <h2 class="font-display font-extrabold text-xl text-navy-900">Head Office &amp; Direct Lines</h2>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-emerald-50 text-wa-600 flex items-center justify-center flex-shrink-0">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Mobile &amp; WhatsApp (Fastest)</div>
+                    <a href="https://wa.me/60124183910" target="_blank" rel="noopener" class="font-bold text-navy-900 hover:text-wa-600 transition">+6012-418 3910</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-crimson-50 text-crimson-600 flex items-center justify-center flex-shrink-0">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Office Telephone</div>
+                    <a href="tel:+6048260407" class="font-bold text-navy-900 hover:text-crimson-600 transition">+604-826 0407</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-slate-100 text-navy-900 flex items-center justify-center flex-shrink-0">
+                    <i class="fa-solid fa-envelope"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Email</div>
+                    <a href="mailto:growpackmovers@outlook.com" class="font-bold text-navy-900 hover:text-crimson-600 transition">growpackmovers@outlook.com</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-slate-100 text-navy-900 flex items-center justify-center flex-shrink-0">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Penang Office Address</div>
+                    <p class="text-sm text-slate-700 font-medium mt-0.5">Complex Farlim, Block 6 Floor 5 Unit 15,<br/>Lebuhraya Thean Teik, 11500 Ayer Itam, Penang</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5 pt-4 border-t border-slate-100">
+                  <div class="w-10 h-10 rounded-xl bg-amber-50 text-gold-500 flex items-center justify-center flex-shrink-0">
+                    <i class="fa-regular fa-clock"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Business Hours</div>
+                    <p class="text-sm text-slate-700 mt-0.5">Mon – Fri: 8:30 AM – 5:30 PM<br/>Saturday: 8:30 AM – 12:30 PM</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Embedded Google Map -->
+              <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                <iframe
+                  title="Grow Pack Movers Kompleks Farlim Penang Map"
+                  src="https://maps.google.com/maps?q=Kompleks%20Farlim%20Ayer%20Itam%20Penang&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  width="100%"
+                  height="250"
+                  style="border:0;"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- ==================== 4-COLUMN DARK FOOTER ==================== -->
+  <footer class="bg-navy-950 text-slate-300 pt-16 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <!-- Col 1: Brand -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 flex-shrink-0">
+              <img src="images/logo.png" alt="Grow Pack Movers Logo" class="w-full h-full object-contain" />
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-white text-base">Grow Pack Movers</div>
+              <div class="text-[11px] text-gold-400 font-semibold">Sdn Bhd (Est. 2012)</div>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">
+            Penang's reliable house, condo, office, machinery, and international moving specialists.
+          </p>
+          <p class="text-xs text-slate-500">Reg: 201201019912 (1004404-X)</p>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h3 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><button onclick="navigateTo('home')" class="hover:text-gold-400 transition">Home</button></li>
+            <li><button onclick="navigateTo('services')" class="hover:text-gold-400 transition">Our Services</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-gold-400 transition">About Us</button></li>
+            <li><button onclick="navigateTo('blog')" class="hover:text-gold-400 transition">Blog &amp; Moving Guides</button></li>
+            <li><button onclick="navigateTo('contact')" class="hover:text-gold-400 transition">Get a Free Quote</button></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Services -->
+        <div>
+          <h3 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Relocation Services</h3>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li>House &amp; Condo Relocation</li>
+            <li>Office &amp; Commercial Moving</li>
+            <li>International Moving &amp; Freight</li>
+            <li>Heavy &amp; Light Machinery Moves</li>
+            <li>Packing &amp; Wooden Crating</li>
+            <li>Storage &amp; Exhibition Handling</li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact -->
+        <div>
+          <h3 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Contact Penang Office</h3>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-location-dot text-crimson-600 mt-1"></i>
+              <span>Complex Farlim, Block 6 Floor 5 Unit 15, Lebuhraya Thean Teik, 11500 Ayer Itam, Penang</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-brands fa-whatsapp text-wa-600"></i>
+              <a href="https://wa.me/60124183910" target="_blank" rel="noopener" class="hover:text-white transition">+6012-418 3910</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-phone text-gold-400"></i>
+              <a href="tel:+6048260407" class="hover:text-white transition">+604-826 0407</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-envelope text-slate-400"></i>
+              <a href="mailto:growpackmovers@outlook.com" class="hover:text-white transition">growpackmovers@outlook.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>&copy; 2026 Grow Pack Movers Sdn Bhd. All rights reserved.</p>
+        <p>Penang Island • Seberang Perai • Peninsular Malaysia • International</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BLOG ARTICLE READER MODAL ==================== -->
+  <div id="articleModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/75 backdrop-blur-sm p-4" onclick="closeArticle(event)">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-y-auto shadow-2xl border border-slate-200" onclick="event.stopPropagation()">
+      <div class="sticky top-0 bg-white/95 backdrop-blur border-b border-slate-200 px-6 py-4 flex items-center justify-between">
+        <span id="modalCategory" class="text-xs font-bold uppercase tracking-wider text-crimson-600 bg-crimson-50 px-3 py-1 rounded-full">Guide</span>
+        <button onclick="closeArticle()" class="w-9 h-9 rounded-lg hover:bg-slate-100 text-slate-600 flex items-center justify-center" aria-label="Close">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+      <div class="p-6 sm:p-8">
+        <h2 id="modalTitle" class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 mb-4"></h2>
+        <div id="modalBody" class="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed"></div>
+        <div class="mt-8 pt-6 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4">
+          <span class="text-sm font-semibold text-navy-900">Need help with your upcoming Penang move?</span>
+          <a href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20read%20your%20moving%20guide%20and%20would%20like%20a%20free%20quote." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-wa-600 hover:bg-wa-700 text-white font-bold text-sm px-5 py-2.5 rounded-xl transition">
+            <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp 012-418 3910
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+  <a
+    href="https://wa.me/60124183910?text=Hi%20Grow%20Pack%20Movers%2C%20I%20would%20like%20a%20free%20moving%20quote."
+    target="_blank"
+    rel="noopener"
+    class="fixed bottom-5 right-5 z-40 group flex items-center gap-2.5"
+    aria-label="Chat on WhatsApp"
+  >
+    <span class="hidden sm:inline-block bg-navy-900 text-white text-xs font-semibold px-3.5 py-2 rounded-xl shadow-lg opacity-0 group-hover:opacity-100 transition duration-200 pointer-events-none">
+      Chat on WhatsApp
+    </span>
+    <span class="w-14 h-14 rounded-full bg-wa-600 hover:bg-wa-700 text-white flex items-center justify-center shadow-xl wa-pulse transition transform group-hover:scale-105">
+      <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </span>
+  </a>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // Single-Page App Navigation
+    function navigateTo(viewId) {
+      document.querySelectorAll('.page-view').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById('view-' + viewId);
+      if (target) target.classList.add('active');
+
+      // Update Desktop Nav active styling
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        if (btn.dataset.nav === viewId) {
+          btn.classList.add('text-crimson-600', 'bg-crimson-50');
+          btn.classList.remove('text-slate-700');
+        } else {
+          btn.classList.remove('text-crimson-600', 'bg-crimson-50');
+          btn.classList.add('text-slate-700');
+        }
+      });
+
+      // Update Mobile Nav active styling
+      document.querySelectorAll('.mobile-nav-link').forEach(btn => {
+        if (btn.dataset.navMobile === viewId) {
+          btn.classList.add('bg-crimson-50', 'text-crimson-600');
+          btn.classList.remove('text-slate-700');
+        } else {
+          btn.classList.remove('bg-crimson-50', 'text-crimson-600');
+          btn.classList.add('text-slate-700');
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Mobile Menu Drawer Toggle
+    function toggleMobileMenu(forceState) {
+      const drawer = document.getElementById('mobileDrawer');
+      const icon = document.getElementById('mobileMenuIcon');
+      const isHidden = drawer.classList.contains('hidden');
+      const shouldOpen = typeof forceState === 'boolean' ? forceState : isHidden;
+
+      if (shouldOpen) {
+        drawer.classList.remove('hidden');
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-xmark');
+      } else {
+        drawer.classList.add('hidden');
+        icon.classList.add('fa-bars');
+        icon.classList.remove('fa-xmark');
+      }
+    }
+
+    // Hero Quick-Quote Form -> WhatsApp
+    function handleHeroQuote(e) {
+      e.preventDefault();
+      const type = document.getElementById('hqType').value;
+      const from = document.getElementById('hqFrom').value.trim();
+      const to = document.getElementById('hqTo').value.trim();
+      const date = document.getElementById('hqDate').value || 'Flexible';
+
+      const msg =
+        "Hi Grow Pack Movers, I would like a free moving quote:%0A" +
+        "• Move Type: " + encodeURIComponent(type) + "%0A" +
+        "• Pickup Area: " + encodeURIComponent(from) + "%0A" +
+        "• Drop-off Area: " + encodeURIComponent(to) + "%0A" +
+        "• Preferred Date: " + encodeURIComponent(date);
+
+      window.open("https://wa.me/60124183910?text=" + msg, "_blank", "noopener");
+    }
+
+    // Full Contact Quote Form -> WhatsApp
+    function handleContactQuote(e) {
+      e.preventDefault();
+      const name = document.getElementById('cqName').value.trim();
+      const phone = document.getElementById('cqPhone').value.trim();
+      const type = document.getElementById('cqType').value;
+      const date = document.getElementById('cqDate').value || 'Flexible';
+      const from = document.getElementById('cqFrom').value.trim();
+      const to = document.getElementById('cqTo').value.trim();
+      const notes = document.getElementById('cqNotes').value.trim() || '-';
+
+      const msg =
+        "Hi Grow Pack Movers, I would like to request a moving quote:%0A" +
+        "• Name: " + encodeURIComponent(name) + "%0A" +
+        "• Contact: " + encodeURIComponent(phone) + "%0A" +
+        "• Move Type: " + encodeURIComponent(type) + "%0A" +
+        "• Pickup: " + encodeURIComponent(from) + "%0A" +
+        "• Drop-off: " + encodeURIComponent(to) + "%0A" +
+        "• Date: " + encodeURIComponent(date) + "%0A" +
+        "• Notes: " + encodeURIComponent(notes);
+
+      window.open("https://wa.me/60124183910?text=" + msg, "_blank", "noopener");
+    }
+
+    // FAQ Accordion
+    function toggleFaq(btn) {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector('i');
+      const isHidden = content.classList.contains('hidden');
+
+      document.querySelectorAll('#faqList .faq-content').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('#faqList button i').forEach(ic => ic.classList.remove('rotate-180'));
+
+      if (isHidden) {
+        content.classList.remove('hidden');
+        icon.classList.add('rotate-180');
+      }
+    }
+
+    // Blog Articles Data & Modal
+    const articles = [
+      {
+        category: "Moving Guide",
+        title: "How to Choose Reliable House Movers in Penang (2026 Checklist)",
+        body: `
+          <p>Relocating a home in Penang involves navigating narrow George Town heritage streets, strict high-rise condo lift bookings, and Penang Bridge peak traffic. Choosing an established mover saves you time, money, and damaged furniture.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 pt-2">1. Verify Company Registration &amp; Track Record</h3>
+          <p>Always check that your mover is a registered Malaysian Sdn Bhd with a verifiable Penang office address and genuine Google reviews. Grow Pack Movers Sdn Bhd has operated from Ayer Itam since 2012.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 pt-2">2. Confirm They Use Their Own Fleet &amp; Crew</h3>
+          <p>Avoid middlemen who outsource your booking to random drivers. Movers with their own enclosed vehicles and trained manpower deliver far better punctuality and careful furniture handling.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 pt-2">3. Ask for a Clear, Upfront Quote</h3>
+          <p>Share photos of your main furniture and confirm what is included—crew size, protective wrapping, and dismantling/reassembly—so there are zero surprise charges on moving day.</p>
+        `
+      },
+      {
+        category: "Condo Tips",
+        title: "Moving Into a Penang High-Rise Condo? 5 Management Rules to Check First",
+        body: `
+          <p>Condominiums across Bayan Lepas, Gelugor, Tanjung Tokong, and Tanjung Bungah enforce strict moving-in guidelines. Checking these five rules at least a week early prevents delays on moving day:</p>
+          <ul class="list-disc pl-5 space-y-2">
+            <li><strong>Advance Moving Permit:</strong> Most management offices require 3 to 7 working days' notice.</li>
+            <li><strong>Refundable Renovation/Moving Deposit:</strong> Prepare the required cheque or online transfer beforehand.</li>
+            <li><strong>Approved Moving Hours:</strong> Many condos restrict heavy moving to weekdays (9:00 AM – 5:00 PM) and half-day Saturdays, with no moving on Sundays or public holidays.</li>
+            <li><strong>Service Lift Padding &amp; Booking:</strong> Confirm that management will pad the service lift and reserve your time slot.</li>
+            <li><strong>Loading Bay Height Clearance:</strong> Share your condo's basement or loading bay height limit with our coordinator so we dispatch the right vehicle.</li>
+          </ul>
+        `
+      },
+      {
+        category: "Corporate",
+        title: "Office Relocation in Penang: How to Move Over a Weekend With Zero Downtime",
+        body: `
+          <p>An office move doesn't have to cost your company a week of lost productivity. With structured Friday-to-Sunday planning, your team can log off Friday afternoon and resume work smoothly on Monday morning.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 pt-2">Friday Afternoon: Colour-Coded Labelling</h3>
+          <p>Assign each department a colour code and label every workstation, chair, monitor, and filing box to match the new floor plan.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 pt-2">Saturday: IT Packing &amp; Main Transport</h3>
+          <p>Our crew wraps monitors and servers with anti-static protection, dismantles modular desks, and transports everything to your new Penang or mainland office.</p>
+          <h3 class="font-display font-bold text-lg text-navy-900 pt-2">Sunday: Reassembly &amp; Final Check</h3>
+          <p>Workstations are reassembled in their exact zones, leaving Sunday afternoon clear for your IT team to reconnect networks before Monday's opening.</p>
+        `
+      }
+    ];
+
+    function openArticle(index) {
+      const art = articles[index];
+      if (!art) return;
+      document.getElementById('modalCategory').textContent = art.category;
+      document.getElementById('modalTitle').textContent = art.title;
+      document.getElementById('modalBody').innerHTML = art.body;
+      const modal = document.getElementById('articleModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeArticle() {
+      const modal = document.getElementById('articleModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+  </script>
+</body>
+</html>
